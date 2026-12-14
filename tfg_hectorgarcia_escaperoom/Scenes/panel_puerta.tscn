@@ -106,10 +106,11 @@ text = "9"
 [node name="PistaLabel" type="Label" parent="."]
 layout_mode = 0
 offset_right = 648.0
-offset_bottom = 78.0
+offset_bottom = 100.0
 theme_override_font_sizes/font_size = 23
-text = "Introduce la secuencia correcta
-de los paneles giratorios:"
+text = "Introduce el número revelado tras
+girar todos los paneles en el orden
+correcto:"
 horizontal_alignment = 1
 vertical_alignment = 1
 

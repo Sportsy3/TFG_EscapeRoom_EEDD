@@ -494,7 +494,7 @@ transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, -2.5125175, 0, 4.389388
 [node name="ParedMarcoPuerta" parent="Puerta" instance=ExtResource("5_xsjx1")]
 
 [node name="Nota" parent="." instance=ExtResource("33_giv11")]
-transform = Transform3D(-1.0359599e-07, 0, -2.37, 0, 2.37, 0, 2.37, 0, -1.0359599e-07, 5.915784, 1.6873994, -2.203254)
+transform = Transform3D(-1.0359599e-07, 0, 2.37, -0.21446964, 2.360276, -9.374766e-09, -2.360276, -0.21446964, -1.0317094e-07, -4.6931653, 1.8817799, -2.6326823)
 
 [node name="ObjetosInteractuables" type="Node" parent="."]
 
