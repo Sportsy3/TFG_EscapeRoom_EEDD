@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://kqyc4fk2mqrp"]
+[gd_scene load_steps=5 format=3 uid="uid://kqyc4fk2mqrp"]
 
 [ext_resource type="Script" uid="uid://b1xtwxf8ebhfp" path="res://Scripts/puzle_colas_pantalla.gd" id="1_u01cd"]
 [ext_resource type="AudioStream" uid="uid://b4aafp2clp2ex" path="res://Audio/PuzleResuelto.mp3" id="2_gtqf3"]
 [ext_resource type="AudioStream" uid="uid://di26d3fxhoj0t" path="res://Audio/PantallaTexto.mp3" id="3_tg7uf"]
+[ext_resource type="Texture2D" uid="uid://bewn6kbraq8jb" path="res://Images/FlechaColas.png" id="4_tg7uf"]
 
 [node name="PuzleColasPantalla" type="Control" groups=["abrir_caja"]]
 layout_mode = 3
@@ -34,10 +35,10 @@ color = Color(0, 0, 0, 1)
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 0
-offset_left = 50.0
+offset_left = 70.0
 offset_top = 29.0
-offset_right = 474.0
-offset_bottom = 411.155
+offset_right = 901.0
+offset_bottom = 470.0
 theme_override_constants/separation = 154
 metadata/logic_bricks_graph = {
 "connections": [],
@@ -88,6 +89,7 @@ metadata/logic_bricks_graph = {
 metadata/logic_bricks_frames = []
 
 [node name="SlotRendija2" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
+layout_direction = 3
 layout_mode = 2
 metadata/logic_bricks_graph = {
 "connections": [],
@@ -215,3 +217,15 @@ stream = ExtResource("2_gtqf3")
 
 [node name="PantallaTexto" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_tg7uf")
+
+[node name="FlechaColas" type="Sprite2D" parent="."]
+position = Vector2(420, 154.00002)
+scale = Vector2(0.16918887, 0.3555947)
+texture = ExtResource("4_tg7uf")
+flip_h = true
+
+[node name="FlechaColas2" type="Sprite2D" parent="."]
+position = Vector2(40.062492, 172)
+scale = Vector2(0.16918887, 0.3555947)
+texture = ExtResource("4_tg7uf")
+flip_v = true

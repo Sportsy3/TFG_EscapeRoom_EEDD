@@ -132,6 +132,18 @@ func _actualizar_slots(contenedor: HBoxContainer, datos: Array):
 		label.text = datos[i] if i < datos.size() else ""
 		panel.add_child(label)
 		contenedor.add_child(panel)
+		
+		# Crear índices para los paneles
+		var indice = Label.new()
+		indice.text = str(i + 1)
+		indice.add_theme_font_size_override("font_size", 10)
+		indice.modulate = Color(1, 1, 1, 0.6)
+		indice.position = Vector2(4, 2)
+		indice.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		indice.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
+		indice.position.x -= 10
+		indice.position.y -= 15
+		panel.add_child(indice)
 
 func _on_reinicio_pressed():
 	pantalla_texto.play(0)

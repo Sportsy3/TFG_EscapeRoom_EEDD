@@ -47,7 +47,8 @@ layout_mode = 2
 [node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
 layout_mode = 2
 theme_override_font_sizes/font_size = 87
-text = "¡Lo lograste!"
+text = "¡Lo lograste!
+"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -56,10 +57,13 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 23
 text = "Has conseguido restaurar la ruta de la nave,
 y pronto podrás acabar los repartos de hoy.
-Esperemos que este incidente no afecte a tu sueldo."
+Esperemos que este incidente no afecte a tu sueldo.
+
+Vuelve a Escapp para terminar la actividad."
 horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="HBoxContainer/VBoxContainer"]
+visible = false
 custom_minimum_size = Vector2(260, 60)
 layout_mode = 2
 size_flags_horizontal = 4
