@@ -62,6 +62,15 @@ func _create_callbacks():
 	_stop_callback = JavaScriptBridge.create_callback(_on_game_stop)
 
 func connect_to_server():
+	if _window.io == null:
+		push_error("socket.io no está cargado en el HTML")
+		emit_signal("authentication_failed")
+		return
+	
+	# Si los callbacks no se han creado todavía, créalos ahora
+	if _connect_callback == null:
+		_create_callbacks()
+	
 	print("Connecting to server...")
 	
 	# Ver la documentación de escapp. los parámetros son:
