@@ -445,7 +445,6 @@ glow_blend_mode = 1
 
 [node name="Sala" type="Node3D" node_paths=PackedStringArray("objetos_debugging", "panel_modulo", "pantalla_info_arboles", "pantalla_colas", "pantalla_grafos", "panel_puerta", "pieza_ordenador", "compartimento_pieza", "caja", "torres_hanoi", "modelo_pieza_compartimento", "modulo_de_construccion", "puerta", "pantallas_diagnosticos", "pantalla_arboles", "animation_player", "pistas")]
 script = ExtResource("1_57om8")
-modo_debug = true
 objetos_debugging = NodePath("ObjetosDeDebugging")
 panel_modulo = NodePath("PantallasInteractuables/PanelModulo/Content")
 pantalla_info_arboles = NodePath("PantallasInteractuables/PantallaInfo/Content")
