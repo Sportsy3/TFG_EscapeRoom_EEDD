@@ -24,7 +24,8 @@ var disco_seleccionado = null  # número de disco actualmente en mano
 	3: $Disco3
 }
 
-const ALTURA_DISCO = 0.2  # grosor de cada disco, para apilar visualmente
+const ALTURA_DISCO = 0.15  # grosor de cada disco, para apilar visualmente
+const ALTURA_LEVANTADO = 0.4
 
 
 func _ready():
@@ -46,14 +47,10 @@ func _seleccionar_disco(numero):
 			if disco_seleccionado == numero:
 				# Click otra vez = deseleccionar
 				disco_seleccionado = null
-				discos[numero].global_position.y -= 0.3  # bajarlo visualmente
-				mover_engranajes.play(0)
 			else:
-				if disco_seleccionado != null:
-					discos[disco_seleccionado].position.y -= 0.3
 				disco_seleccionado = numero
-				discos[numero].position.y += 0.3  # "levantarlo" visualmente
-				mover_engranajes.play(0)
+			mover_engranajes.play(0)
+			_actualizar_posiciones()
 			return
 	# Si no es el disco superior, no se puede coger (opcional: sonido de error)
 
@@ -69,18 +66,14 @@ func _mover_a_torre(torre_destino):
 			if not pila.is_empty() and pila[-1] == disco_seleccionado:
 				pila.pop_back()
 				break
-
+		
 		# Añadirlo a la nueva torre
 		pila_destino.append(disco_seleccionado)
-		discos[disco_seleccionado].position.y -= 0.3  # bajarlo de "en mano"
 		mover_engranajes.play(0)
 		disco_seleccionado = null
-
 		_actualizar_posiciones()
 		_comprobar_victoria()
-	else:
-		# Movimiento inválido (opcional: feedback visual/sonoro)
-		pass
+
 
 func _actualizar_posiciones():
 	for torre_nombre in torres:
@@ -90,6 +83,8 @@ func _actualizar_posiciones():
 			var numero_disco = pila[i]
 			var nueva_pos = pos_base
 			nueva_pos.y = pos_base.y + (i* ALTURA_DISCO)
+			if numero_disco == disco_seleccionado:
+				nueva_pos.y += ALTURA_LEVANTADO
 			discos[numero_disco].global_position = nueva_pos
 
 func _comprobar_victoria():
