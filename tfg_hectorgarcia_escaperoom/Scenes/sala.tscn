@@ -743,7 +743,7 @@ content_size = Vector2(534, 534)
 [node name="Content" parent="PantallasInteractuables/PanelModulo" instance=ExtResource("26_xsjx1")]
 
 [node name="PantallasDiagnosticos" parent="PantallasInteractuables" instance=ExtResource("27_361mr")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1122212, 0.575292, -4.223543)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1122212, 0.9450654, -4.223543)
 
 [node name="Decoraciones" type="Node" parent="."]
 
@@ -808,6 +808,18 @@ skeleton = NodePath("../..")
 collision_layer = 15
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Decoraciones/ApoyoCaja2/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01928711, -0.0021972656)
+shape = SubResource("BoxShape3D_1fkdo")
+
+[node name="ApoyoPantallas" type="MeshInstance3D" parent="Decoraciones/ApoyoCaja2"]
+transform = Transform3D(1.8861189, 0, 0, 0, 2.0426056, 0, 0, 0, 1, -0.94632435, -0.16636918, -6.0612197)
+mesh = SubResource("BoxMesh_mw4mc")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Decoraciones/ApoyoCaja2/ApoyoPantallas"]
+collision_layer = 15
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Decoraciones/ApoyoCaja2/ApoyoPantallas/StaticBody3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01928711, -0.0021972656)
 shape = SubResource("BoxShape3D_1fkdo")
 
@@ -1413,13 +1425,13 @@ visible = false
 [node name="Luces" type="Node" parent="."]
 
 [node name="OmniLight3D" type="OmniLight3D" parent="Luces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8716264, 2.4015415, -4.260665)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8716264, 2.7713149, -4.260665)
 light_color = Color(0, 0.7689352, 0, 1)
 omni_range = 1.064659
 omni_attenuation = 0.3
 
 [node name="OmniLight3D2" type="OmniLight3D" parent="Luces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7191305, 1.2859586, -4.402414)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7191305, 1.655732, -4.402414)
 light_color = Color(1, 0, 0, 1)
 omni_range = 0.98894274
 omni_attenuation = 0.3

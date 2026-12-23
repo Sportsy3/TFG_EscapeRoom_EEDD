@@ -41,7 +41,7 @@ offset_top = 102.0
 offset_right = 647.0
 offset_bottom = 127.0
 theme_override_font_sizes/font_size = 18
-text = "Fotografía de estrellas en dirrección norte:"
+text = "Fotografía de estrellas en dirección norte:"
 
 [node name="ColorRect" type="ColorRect" parent="."]
 layout_mode = 0
